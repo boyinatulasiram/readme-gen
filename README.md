@@ -8,11 +8,11 @@
 </p>
 
 <p align="center">
-  <img src="./atelier/stats.ca40a57c.svg" width="49%" alt="GitHub stats"/>
+  <img src="./atelier/stats.06d1973b.svg" width="49%" alt="GitHub stats"/>
   <img src="./atelier/languages.866077a7.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.f5ebc4b5.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.36f2f4ac.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/boyinatulasiram/ISARK-Tracer"><img src="./atelier/repo-1.b5c72b55.svg" width="49%" alt="ISARK-Tracer"/></a>
@@ -21,6 +21,6 @@
   <a href="https://github.com/boyinatulasiram/ResearchPilot"><img src="./atelier/repo-4.dd27efdb.svg" width="49%" alt="ResearchPilot"/></a>
 </p>
 
-<p align="center"><img src="./atelier/footer.c16cc8b2.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.3608e7d3.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->
